@@ -1,0 +1,40 @@
+Text: i like the new payment and it is easy to use my ticket number is
+Actual: positive
+Predicted: positive
+--------------------------------------------------
+Text: great service and clear communication from the support team
+Actual: positive
+Predicted: positive
+--------------------------------------------------
+Text: my refund is still pending and this experience is frustrating
+Actual: negative
+Predicted: negative
+--------------------------------------------------
+Text: the app crashes whenever i try to use analytics
+Actual: negative
+Predicted: negative
+--------------------------------------------------
+Text: the response from the team was helpful and professional
+Actual: positive
+Predicted: positive
+--------------------------------------------------
+Text: can someone explain the difference between the plans
+Actual: neutral
+Predicted: neutral
+--------------------------------------------------
+Text: i like the new video call and it is easy to use
+Actual: positive
+Predicted: positive
+--------------------------------------------------
+Text: i like the new report download and it is easy to use
+Actual: positive
+Predicted: positive
+--------------------------------------------------
+Text: can someone explain the difference between the plans
+Actual: neutral
+Predicted: neutral
+--------------------------------------------------
+Text: i want to understand the warranty terms for this product
+Actual: neutral
+Predicted: neutral
+--------------------------------------------------
